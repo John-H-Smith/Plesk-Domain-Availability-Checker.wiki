@@ -15,6 +15,8 @@ Do a test run using `node ./app.js`
 
 Alternatively, you can provide login data as parameters:
 `node ./app.js -u user -p password -h hostname`
+*OR*
+You can neither provide login credentials to config nor as parameter, you will get prompted!
 
 
 ## Please note that running on a external server is strongly adviced!
