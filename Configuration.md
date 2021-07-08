@@ -2,7 +2,7 @@
 First of all, rename `config.js.sample` to `config.js`.
 Then edit the file according to this descriptions:
 ```
-exports.plesk_host = {
+exports.plesk_host = {                                                        // If you don't provide, you will be prompted!
     hostname: 'my.host.com',                                                  // Hostname/ip of plesk server
     login_data: {                                                             
         user: 'username',                                                     // Administrator username of plesk server
