@@ -14,8 +14,11 @@ Run `npm i` to load all needed dependencies.
 Do a test run using `node ./app.js`
 
 Alternatively, you can provide login data as parameters:
+
 `node ./app.js -u user -p password -h hostname`
-*OR*
+
+**OR**
+
 You can neither provide login credentials to config nor as parameter, you will get prompted!
 
 
